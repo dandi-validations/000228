@@ -1,0 +1,294 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2.sif to /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-12T19:06:39+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-12T19:06:39+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000228 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000228 --output ./derivatives bash './code/run.sh' '.' '000228' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000228/draft/dandiset.yaml?versionId=mJKRfs3Pt7bpL8UB9_mpo.BAD1jucRhO'"...
+2026-12-12T19:06:39+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.0.2"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000228 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-044/sub-H20-28-044_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-014/sub-H19-28-014_obj-1vvnf49_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-014/sub-H19-28-014_obj-al2ynk_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-008/sub-H20-28-008_obj-i3x4vp_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-008/sub-H20-28-008_obj-1umszxs_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-008/sub-H20-28-008_obj-te87he_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-009/sub-H20-28-009_obj-qy58hs_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-009/sub-H20-28-009_obj-1htwdn3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-002/sub-H20-28-002_obj-uax3za_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-019/sub-H20-28-019_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-025/sub-H19-28-025_obj-wkku4c_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-011/sub-H20-28-011_obj-sildgg_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-007/sub-H19-28-007_obj-c8deye_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-022/sub-H18-28-022_obj-ggvvth_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-039/sub-H20-28-039_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-022/sub-H18-28-022_obj-1eueuiq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-012/sub-H20-28-012_obj-g8qjm1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-026/sub-H18-28-026_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-022/sub-H20-28-022_obj-vc7ewc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-022/sub-H20-28-022_obj-hks4n9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-022/sub-H20-28-022_obj-wgln24_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-006/sub-H20-28-006_obj-1l25o4r_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-006/sub-H20-28-006_obj-f1jsq6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-006/sub-H20-28-006_obj-mpb7lx_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-025/sub-H18-28-025_obj-4ubkfz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-025/sub-H18-28-025_obj-jr1eyz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-015/sub-H19-28-015_obj-1fmmdzl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-015/sub-H19-28-015_obj-1jk0ah4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-023/sub-H20-28-023_obj-llul8t_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-015/sub-H19-28-015_obj-x3o60t_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-016/sub-H18-28-016_obj-1l4l0lo_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-028/sub-H20-28-028_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-018/sub-H19-28-018_obj-1uetfl7_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-004/sub-H20-28-004_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-031/sub-H20-28-031_obj-1sg4t1h_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-031/sub-H20-28-031_obj-c7jkoq_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-031/sub-H20-28-031_obj-lyvbp5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-013/sub-H18-28-013_obj-i2h56d_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-015/sub-H18-28-015_obj-wqd7m6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-013/sub-H18-28-013_obj-ephl9m_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-015/sub-H18-28-015_obj-1ojvqk8_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-015/sub-H18-28-015_obj-1s6q6nd_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-014/sub-H19-28-014_obj-147goqv_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-019/sub-H19-28-019_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-020/sub-H18-28-020_obj-1lngkye_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-020/sub-H18-28-020_obj-1k1xs83_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-020/sub-H18-28-020_obj-1medi5m_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-008/sub-H20-28-008_obj-fio5y9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-005/sub-H19-28-005_obj-qtr6wy_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-005/sub-H19-28-005_obj-no5qay_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-009/sub-H20-28-009_obj-1sz7ccv_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-009/sub-H20-28-009_obj-1ge6w8q_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-002/sub-H20-28-002_obj-81b7j5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-002/sub-H20-28-002_obj-1gybi3a_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-025/sub-H19-28-025_obj-489c6f_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-027/sub-H20-28-027_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-011/sub-H20-28-011_obj-7hclv4_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-025/sub-H19-28-025_obj-1r9l6s_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-007/sub-H19-28-007_obj-1g4rj5c_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-007/sub-H19-28-007_obj-1jyzyo5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-022/sub-H18-28-022_obj-zawl1i_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-022/sub-H18-28-022_obj-of4o52_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-022/sub-H18-28-022_obj-dkqjza_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-022/sub-H18-28-022_obj-1nyyyz6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-012/sub-H20-28-012_obj-tzf0d6_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-012/sub-H20-28-012_obj-1qnchn1_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-001/sub-H19-28-001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-012/sub-H20-28-012_obj-1dt8l2q_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-022/sub-H20-28-022_obj-11wxfnz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-022/sub-H20-28-022_obj-n508z5_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-006/sub-H20-28-006_obj-phy1fd_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-006/sub-H20-28-006_obj-1pljmik_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-006/sub-H20-28-006_obj-t8xnys_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-006/sub-H20-28-006_obj-zecvo9_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-025/sub-H18-28-025_obj-ny4ziz_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-015/sub-H19-28-015_obj-vw9ofl_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-015/sub-H19-28-015_obj-zxmk0p_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-025/sub-H18-28-025_obj-r0wovk_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-015/sub-H19-28-015_obj-z2ba0c_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-023/sub-H20-28-023_obj-1ix6tdo_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-016/sub-H18-28-016_obj-xswdmm_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-018/sub-H20-28-018_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-015/sub-H19-28-015_obj-19sczoc_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-018/sub-H19-28-018_obj-11qqs7l_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H19-28-018/sub-H19-28-018_obj-1gyev0i_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H20-28-031/sub-H20-28-031_obj-1m35aw3_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-013/sub-H18-28-013_obj-1piss2h_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-013/sub-H18-28-013_obj-189zl3t_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-015/sub-H18-28-015_obj-sj5n50_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-015/sub-H18-28-015_obj-3u86xs_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0/sourcedata/000228/sub-H18-28-011/sub-H18-28-011_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 91)
+Registered 91 of 91 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000228 (--missing-file-content=stream, -J 8) ===
+2026-12-12 19:06:46,533 [    INFO] Validating 91 files
+2026-12-12 19:07:00,083 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:00,799 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:02,007 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:03,879 [    INFO] [1/91] sub-H20-28-031/sub-H20-28-031_obj-1sg4t1h_icephys.nwb: 5 issues
+2026-12-12 19:07:04,467 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:05,565 [    INFO] [2/91] sub-H19-28-018/sub-H19-28-018_obj-11qqs7l_icephys.nwb: 5 issues
+2026-12-12 19:07:05,942 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:05,943 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:06,691 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:07,382 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-12 19:07:08,215 [    INFO] [3/91] sub-H19-28-018/sub-H19-28-018_obj-1uetfl7_icephys.nwb: 5 issues
+2026-12-12 19:07:12,409 [    INFO] [4/91] sub-H20-28-028/sub-H20-28-028_icephys.nwb: 5 issues
+2026-12-12 19:07:15,601 [    INFO] [5/91] sub-H20-28-011/sub-H20-28-011_obj-7hclv4_icephys.nwb: 6 issues
+2026-12-12 19:07:15,826 [    INFO] [6/91] sub-H20-28-011/sub-H20-28-011_obj-sildgg_icephys.nwb: 5 issues
+2026-12-12 19:07:17,691 [    INFO] [7/91] sub-H20-28-031/sub-H20-28-031_obj-1m35aw3_icephys.nwb: 5 issues
+2026-12-12 19:07:17,751 [    INFO] [8/91] sub-H19-28-018/sub-H19-28-018_obj-1gyev0i_icephys.nwb: 6 issues
+2026-12-12 19:07:22,761 [    INFO] [9/91] sub-H20-28-031/sub-H20-28-031_obj-lyvbp5_icephys.nwb: 5 issues
+2026-12-12 19:07:27,429 [    INFO] [10/91] sub-H20-28-031/sub-H20-28-031_obj-c7jkoq_icephys.nwb: 5 issues
+2026-12-12 19:07:30,897 [    INFO] [11/91] sub-H20-28-012/sub-H20-28-012_obj-g8qjm1_icephys.nwb: 5 issues
+2026-12-12 19:07:32,238 [    INFO] [12/91] sub-H20-28-044/sub-H20-28-044_icephys.nwb: 5 issues
+2026-12-12 19:07:37,103 [    INFO] [13/91] sub-H20-28-012/sub-H20-28-012_obj-1qnchn1_icephys.nwb: 5 issues
+2026-12-12 19:07:37,887 [    INFO] [14/91] sub-H20-28-012/sub-H20-28-012_obj-1dt8l2q_icephys.nwb: 5 issues
+2026-12-12 19:07:38,241 [    INFO] [15/91] sub-H18-28-020/sub-H18-28-020_obj-1lngkye_icephys.nwb: 5 issues
+2026-12-12 19:07:40,659 [    INFO] [16/91] sub-H20-28-012/sub-H20-28-012_obj-tzf0d6_icephys.nwb: 5 issues
+2026-12-12 19:07:46,988 [    INFO] [17/91] sub-H20-28-019/sub-H20-28-019_icephys.nwb: 5 issues
+2026-12-12 19:07:50,589 [    INFO] [18/91] sub-H18-28-020/sub-H18-28-020_obj-1medi5m_icephys.nwb: 5 issues
+2026-12-12 19:07:52,248 [    INFO] [19/91] sub-H19-28-014/sub-H19-28-014_obj-al2ynk_icephys.nwb: 5 issues
+2026-12-12 19:07:54,455 [    INFO] [20/91] sub-H20-28-023/sub-H20-28-023_obj-llul8t_icephys.nwb: 6 issues
+2026-12-12 19:07:56,547 [    INFO] [21/91] sub-H20-28-023/sub-H20-28-023_obj-1ix6tdo_icephys.nwb: 6 issues
+2026-12-12 19:07:57,684 [    INFO] [22/91] sub-H19-28-014/sub-H19-28-014_obj-1vvnf49_icephys.nwb: 5 issues
+2026-12-12 19:08:07,472 [    INFO] [23/91] sub-H19-28-014/sub-H19-28-014_obj-147goqv_icephys.nwb: 5 issues
+2026-12-12 19:08:09,247 [    INFO] [24/91] sub-H20-28-002/sub-H20-28-002_obj-81b7j5_icephys.nwb: 6 issues
+2026-12-12 19:08:15,007 [    INFO] [25/91] sub-H20-28-002/sub-H20-28-002_obj-1gybi3a_icephys.nwb: 6 issues
+2026-12-12 19:08:16,351 [    INFO] [26/91] sub-H18-28-020/sub-H18-28-020_obj-1k1xs83_icephys.nwb: 5 issues
+2026-12-12 19:08:30,016 [    INFO] [27/91] sub-H18-28-022/sub-H18-28-022_obj-1eueuiq_icephys.nwb: 5 issues
+2026-12-12 19:08:35,911 [    INFO] [28/91] sub-H20-28-002/sub-H20-28-002_obj-uax3za_icephys.nwb: 6 issues
+2026-12-12 19:08:36,381 [    INFO] [29/91] sub-H18-28-022/sub-H18-28-022_obj-zawl1i_icephys.nwb: 5 issues
+2026-12-12 19:08:39,827 [    INFO] [30/91] sub-H18-28-022/sub-H18-28-022_obj-dkqjza_icephys.nwb: 5 issues
+2026-12-12 19:08:48,454 [    INFO] [31/91] sub-H18-28-022/sub-H18-28-022_obj-of4o52_icephys.nwb: 5 issues
+2026-12-12 19:08:49,079 [    INFO] [32/91] sub-H20-28-022/sub-H20-28-022_obj-11wxfnz_icephys.nwb: 5 issues
+2026-12-12 19:08:54,207 [    INFO] [33/91] sub-H18-28-022/sub-H18-28-022_obj-ggvvth_icephys.nwb: 5 issues
+2026-12-12 19:08:56,310 [    INFO] [34/91] sub-H18-28-011/sub-H18-28-011_icephys.nwb: 5 issues
+2026-12-12 19:08:56,823 [    INFO] [35/91] sub-H20-28-022/sub-H20-28-022_obj-n508z5_icephys.nwb: 5 issues
+2026-12-12 19:09:09,849 [    INFO] [36/91] sub-H18-28-022/sub-H18-28-022_obj-1nyyyz6_icephys.nwb: 5 issues
+2026-12-12 19:09:13,065 [    INFO] [37/91] sub-H20-28-022/sub-H20-28-022_obj-vc7ewc_icephys.nwb: 6 issues
+2026-12-12 19:09:17,756 [    INFO] [38/91] sub-H20-28-022/sub-H20-28-022_obj-wgln24_icephys.nwb: 6 issues
+2026-12-12 19:09:18,055 [    INFO] [39/91] sub-H18-28-015/sub-H18-28-015_obj-1s6q6nd_icephys.nwb: 5 issues
+2026-12-12 19:09:19,406 [    INFO] [40/91] sub-H18-28-015/sub-H18-28-015_obj-sj5n50_icephys.nwb: 5 issues
+2026-12-12 19:09:20,248 [    INFO] [41/91] sub-H18-28-015/sub-H18-28-015_obj-3u86xs_icephys.nwb: 5 issues
+2026-12-12 19:09:23,679 [    INFO] [42/91] sub-H20-28-022/sub-H20-28-022_obj-hks4n9_icephys.nwb: 5 issues
+2026-12-12 19:09:31,430 [    INFO] [43/91] sub-H18-28-015/sub-H18-28-015_obj-1ojvqk8_icephys.nwb: 5 issues
+2026-12-12 19:09:35,367 [    INFO] [44/91] sub-H18-28-015/sub-H18-28-015_obj-wqd7m6_icephys.nwb: 5 issues
+2026-12-12 19:09:37,665 [    INFO] [45/91] sub-H19-28-025/sub-H19-28-025_obj-wkku4c_icephys.nwb: 5 issues
+2026-12-12 19:09:39,335 [    INFO] [46/91] sub-H19-28-025/sub-H19-28-025_obj-1r9l6s_icephys.nwb: 5 issues
+2026-12-12 19:09:40,029 [    INFO] [47/91] sub-H19-28-025/sub-H19-28-025_obj-489c6f_icephys.nwb: 5 issues
+2026-12-12 19:09:41,594 [    INFO] [48/91] sub-H19-28-019/sub-H19-28-019_icephys.nwb: 5 issues
+2026-12-12 19:09:48,978 [    INFO] [49/91] sub-H18-28-025/sub-H18-28-025_obj-jr1eyz_icephys.nwb: 5 issues
+2026-12-12 19:09:52,775 [    INFO] [50/91] sub-H18-28-026/sub-H18-28-026_icephys.nwb: 5 issues
+2026-12-12 19:09:53,183 [    INFO] [51/91] sub-H20-28-004/sub-H20-28-004_icephys.nwb: 5 issues
+2026-12-12 19:09:55,766 [    INFO] [52/91] sub-H18-28-025/sub-H18-28-025_obj-4ubkfz_icephys.nwb: 5 issues
+2026-12-12 19:09:59,857 [    INFO] [53/91] sub-H18-28-025/sub-H18-28-025_obj-ny4ziz_icephys.nwb: 5 issues
+2026-12-12 19:10:11,881 [    INFO] [54/91] sub-H18-28-013/sub-H18-28-013_obj-i2h56d_icephys.nwb: 5 issues
+2026-12-12 19:10:20,302 [    INFO] [55/91] sub-H18-28-013/sub-H18-28-013_obj-1piss2h_icephys.nwb: 5 issues
+2026-12-12 19:10:21,234 [    INFO] [56/91] sub-H18-28-016/sub-H18-28-016_obj-xswdmm_icephys.nwb: 5 issues
+2026-12-12 19:10:21,656 [    INFO] [57/91] sub-H18-28-013/sub-H18-28-013_obj-189zl3t_icephys.nwb: 5 issues
+2026-12-12 19:10:22,233 [    INFO] [58/91] sub-H18-28-016/sub-H18-28-016_obj-1l4l0lo_icephys.nwb: 5 issues
+2026-12-12 19:10:28,233 [    INFO] [59/91] sub-H19-28-001/sub-H19-28-001_icephys.nwb: 5 issues
+2026-12-12 19:10:36,037 [    INFO] [60/91] sub-H18-28-013/sub-H18-28-013_obj-ephl9m_icephys.nwb: 5 issues
+2026-12-12 19:10:50,370 [    INFO] [61/91] sub-H18-28-025/sub-H18-28-025_obj-r0wovk_icephys.nwb: 5 issues
+2026-12-12 19:11:02,397 [    INFO] [62/91] sub-H20-28-027/sub-H20-28-027_icephys.nwb: 5 issues
+2026-12-12 19:11:07,351 [    INFO] [63/91] sub-H19-28-015/sub-H19-28-015_obj-x3o60t_icephys.nwb: 5 issues
+2026-12-12 19:11:12,013 [    INFO] [64/91] sub-H19-28-007/sub-H19-28-007_obj-1g4rj5c_icephys.nwb: 5 issues
+2026-12-12 19:11:14,928 [    INFO] [65/91] sub-H19-28-007/sub-H19-28-007_obj-1jyzyo5_icephys.nwb: 5 issues
+2026-12-12 19:11:15,298 [    INFO] [66/91] sub-H19-28-007/sub-H19-28-007_obj-c8deye_icephys.nwb: 5 issues
+2026-12-12 19:11:17,189 [    INFO] [67/91] sub-H19-28-015/sub-H19-28-015_obj-1fmmdzl_icephys.nwb: 5 issues
+2026-12-12 19:11:23,180 [    INFO] [68/91] sub-H19-28-015/sub-H19-28-015_obj-19sczoc_icephys.nwb: 5 issues
+2026-12-12 19:11:24,612 [    INFO] [69/91] sub-H19-28-015/sub-H19-28-015_obj-1jk0ah4_icephys.nwb: 5 issues
+2026-12-12 19:11:24,895 [    INFO] [70/91] sub-H19-28-015/sub-H19-28-015_obj-vw9ofl_icephys.nwb: 5 issues
+2026-12-12 19:11:33,316 [    INFO] [71/91] sub-H20-28-018/sub-H20-28-018_icephys.nwb: 5 issues
+2026-12-12 19:11:35,523 [    INFO] [72/91] sub-H19-28-015/sub-H19-28-015_obj-z2ba0c_icephys.nwb: 5 issues
+2026-12-12 19:11:40,679 [    INFO] [73/91] sub-H19-28-005/sub-H19-28-005_obj-qtr6wy_icephys.nwb: 5 issues
+2026-12-12 19:11:40,819 [    INFO] [74/91] sub-H19-28-015/sub-H19-28-015_obj-zxmk0p_icephys.nwb: 5 issues
+2026-12-12 19:11:42,316 [    INFO] [75/91] sub-H20-28-006/sub-H20-28-006_obj-1pljmik_icephys.nwb: 5 issues
+2026-12-12 19:11:42,514 [    INFO] [76/91] sub-H20-28-006/sub-H20-28-006_obj-mpb7lx_icephys.nwb: 6 issues
+2026-12-12 19:11:43,132 [    INFO] [77/91] sub-H20-28-006/sub-H20-28-006_obj-phy1fd_icephys.nwb: 6 issues
+2026-12-12 19:11:48,474 [    INFO] [78/91] sub-H20-28-006/sub-H20-28-006_obj-1l25o4r_icephys.nwb: 5 issues
+2026-12-12 19:11:49,957 [    INFO] [79/91] sub-H19-28-005/sub-H19-28-005_obj-no5qay_icephys.nwb: 5 issues
+2026-12-12 19:11:55,346 [    INFO] [80/91] sub-H20-28-006/sub-H20-28-006_obj-f1jsq6_icephys.nwb: 5 issues
+2026-12-12 19:11:58,564 [    INFO] [81/91] sub-H20-28-006/sub-H20-28-006_obj-t8xnys_icephys.nwb: 5 issues
+2026-12-12 19:12:02,211 [    INFO] [82/91] sub-H20-28-008/sub-H20-28-008_obj-1umszxs_icephys.nwb: 5 issues
+2026-12-12 19:12:03,226 [    INFO] [83/91] sub-H20-28-008/sub-H20-28-008_obj-i3x4vp_icephys.nwb: 5 issues
+2026-12-12 19:12:03,491 [    INFO] [84/91] sub-H20-28-008/sub-H20-28-008_obj-fio5y9_icephys.nwb: 5 issues
+2026-12-12 19:12:04,290 [    INFO] [85/91] sub-H20-28-006/sub-H20-28-006_obj-zecvo9_icephys.nwb: 6 issues
+2026-12-12 19:12:08,332 [    INFO] [86/91] sub-H20-28-039/sub-H20-28-039_icephys.nwb: 5 issues
+2026-12-12 19:12:20,426 [    INFO] [87/91] sub-H20-28-009/sub-H20-28-009_obj-qy58hs_icephys.nwb: 5 issues
+2026-12-12 19:12:22,512 [    INFO] [88/91] sub-H20-28-009/sub-H20-28-009_obj-1htwdn3_icephys.nwb: 6 issues
+2026-12-12 19:12:22,830 [    INFO] [89/91] sub-H20-28-008/sub-H20-28-008_obj-te87he_icephys.nwb: 5 issues
+2026-12-12 19:12:30,881 [    INFO] [90/91] sub-H20-28-009/sub-H20-28-009_obj-1ge6w8q_icephys.nwb: 6 issues
+2026-12-12 19:12:31,476 [    INFO] [91/91] sub-H20-28-009/sub-H20-28-009_obj-1sz7ccv_icephys.nwb: 5 issues
+2026-12-12 19:12:32,911 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 560
+By severity:
+  ERROR: 364
+  WARNING: 105
+  INFO: 91
+By validator:
+  pynwb: 273
+  nwbinspector: 196
+  dandi: 91
+By standard:
+  NWB: 273
+  N/A: 196
+  DANDI-LAYOUT: 91
+2026-12-12 19:12:32,912 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.06.44Z-3876.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-12 19:12:33,677 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.12-19.12.33Z-25530.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000228/000228/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000228/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-12T19:12:37+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.0.2v0.12.0: dandi validate (streaming) of Dandiset 000228 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000228 --output ./derivatives bash './code/run.sh' '.' '000228' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000228/draft/dandiset.yaml?versionId=mJKRfs3Pt7bpL8UB9_mpo.BAD1jucRhO'
+Log files location: ./logs/duct_
+Wall Clock Time: 358.510 sec
+Memory Peak Usage (RSS): 2.9 GB
+Memory Average Usage (RSS): 2.5 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 35.0 GB
+Memory Peak Percentage: 16.70%
+Memory Average Percentage: 14.36%
+CPU Peak Usage: 438.50%
+Average CPU Usage: 91.58%
+
