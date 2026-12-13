@@ -1,0 +1,126 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:48:08,270 [    INFO] Validating 91 files
+2026-12-13 03:48:20,659 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:20,701 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:20,958 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:23,456 [    INFO] [1/91] sub-H20-28-031/sub-H20-28-031_obj-1sg4t1h_icephys.nwb: 5 issues
+2026-12-13 03:48:23,501 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:23,807 [    INFO] [2/91] sub-H19-28-018/sub-H19-28-018_obj-11qqs7l_icephys.nwb: 5 issues
+2026-12-13 03:48:24,561 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:24,576 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:24,584 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:24,666 [    INFO] [3/91] sub-H19-28-018/sub-H19-28-018_obj-1uetfl7_icephys.nwb: 5 issues
+2026-12-13 03:48:25,409 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:48:28,530 [    INFO] [4/91] sub-H20-28-028/sub-H20-28-028_icephys.nwb: 5 issues
+2026-12-13 03:48:30,514 [    INFO] [5/91] sub-H20-28-011/sub-H20-28-011_obj-7hclv4_icephys.nwb: 6 issues
+2026-12-13 03:48:30,770 [    INFO] [6/91] sub-H20-28-011/sub-H20-28-011_obj-sildgg_icephys.nwb: 5 issues
+2026-12-13 03:48:31,370 [    INFO] [7/91] sub-H19-28-018/sub-H19-28-018_obj-1gyev0i_icephys.nwb: 6 issues
+2026-12-13 03:48:31,989 [    INFO] [8/91] sub-H20-28-031/sub-H20-28-031_obj-1m35aw3_icephys.nwb: 5 issues
+2026-12-13 03:48:33,941 [    INFO] [9/91] sub-H20-28-031/sub-H20-28-031_obj-lyvbp5_icephys.nwb: 5 issues
+2026-12-13 03:48:38,218 [    INFO] [10/91] sub-H20-28-031/sub-H20-28-031_obj-c7jkoq_icephys.nwb: 5 issues
+2026-12-13 03:48:39,894 [    INFO] [11/91] sub-H20-28-012/sub-H20-28-012_obj-g8qjm1_icephys.nwb: 5 issues
+2026-12-13 03:48:40,189 [    INFO] [12/91] sub-H20-28-044/sub-H20-28-044_icephys.nwb: 5 issues
+2026-12-13 03:48:43,291 [    INFO] [13/91] sub-H20-28-012/sub-H20-28-012_obj-1qnchn1_icephys.nwb: 5 issues
+2026-12-13 03:48:43,426 [    INFO] [14/91] sub-H20-28-012/sub-H20-28-012_obj-1dt8l2q_icephys.nwb: 5 issues
+2026-12-13 03:48:44,524 [    INFO] [15/91] sub-H18-28-020/sub-H18-28-020_obj-1lngkye_icephys.nwb: 5 issues
+2026-12-13 03:48:46,159 [    INFO] [16/91] sub-H20-28-012/sub-H20-28-012_obj-tzf0d6_icephys.nwb: 5 issues
+2026-12-13 03:48:50,063 [    INFO] [17/91] sub-H20-28-019/sub-H20-28-019_icephys.nwb: 5 issues
+2026-12-13 03:48:50,558 [    INFO] [18/91] sub-H18-28-020/sub-H18-28-020_obj-1medi5m_icephys.nwb: 5 issues
+2026-12-13 03:48:52,118 [    INFO] [19/91] sub-H19-28-014/sub-H19-28-014_obj-al2ynk_icephys.nwb: 5 issues
+2026-12-13 03:48:54,059 [    INFO] [20/91] sub-H20-28-023/sub-H20-28-023_obj-llul8t_icephys.nwb: 6 issues
+2026-12-13 03:48:54,879 [    INFO] [21/91] sub-H20-28-023/sub-H20-28-023_obj-1ix6tdo_icephys.nwb: 6 issues
+2026-12-13 03:48:55,594 [    INFO] [22/91] sub-H19-28-014/sub-H19-28-014_obj-1vvnf49_icephys.nwb: 5 issues
+2026-12-13 03:49:02,416 [    INFO] [23/91] sub-H20-28-002/sub-H20-28-002_obj-81b7j5_icephys.nwb: 6 issues
+2026-12-13 03:49:02,620 [    INFO] [24/91] sub-H19-28-014/sub-H19-28-014_obj-147goqv_icephys.nwb: 5 issues
+2026-12-13 03:49:07,555 [    INFO] [25/91] sub-H20-28-002/sub-H20-28-002_obj-1gybi3a_icephys.nwb: 6 issues
+2026-12-13 03:49:08,011 [    INFO] [26/91] sub-H18-28-020/sub-H18-28-020_obj-1k1xs83_icephys.nwb: 5 issues
+2026-12-13 03:49:16,484 [    INFO] [27/91] sub-H18-28-022/sub-H18-28-022_obj-1eueuiq_icephys.nwb: 5 issues
+2026-12-13 03:49:19,778 [    INFO] [28/91] sub-H20-28-002/sub-H20-28-002_obj-uax3za_icephys.nwb: 6 issues
+2026-12-13 03:49:20,060 [    INFO] [29/91] sub-H18-28-022/sub-H18-28-022_obj-zawl1i_icephys.nwb: 5 issues
+2026-12-13 03:49:21,986 [    INFO] [30/91] sub-H18-28-022/sub-H18-28-022_obj-dkqjza_icephys.nwb: 5 issues
+2026-12-13 03:49:27,699 [    INFO] [31/91] sub-H18-28-022/sub-H18-28-022_obj-of4o52_icephys.nwb: 5 issues
+2026-12-13 03:49:28,664 [    INFO] [32/91] sub-H20-28-022/sub-H20-28-022_obj-11wxfnz_icephys.nwb: 5 issues
+2026-12-13 03:49:31,183 [    INFO] [33/91] sub-H18-28-022/sub-H18-28-022_obj-ggvvth_icephys.nwb: 5 issues
+2026-12-13 03:49:32,383 [    INFO] [34/91] sub-H20-28-022/sub-H20-28-022_obj-n508z5_icephys.nwb: 5 issues
+2026-12-13 03:49:32,393 [    INFO] [35/91] sub-H18-28-011/sub-H18-28-011_icephys.nwb: 5 issues
+2026-12-13 03:49:40,460 [    INFO] [36/91] sub-H18-28-022/sub-H18-28-022_obj-1nyyyz6_icephys.nwb: 5 issues
+2026-12-13 03:49:42,891 [    INFO] [37/91] sub-H20-28-022/sub-H20-28-022_obj-vc7ewc_icephys.nwb: 6 issues
+2026-12-13 03:49:45,469 [    INFO] [38/91] sub-H18-28-015/sub-H18-28-015_obj-1s6q6nd_icephys.nwb: 5 issues
+2026-12-13 03:49:46,597 [    INFO] [39/91] sub-H20-28-022/sub-H20-28-022_obj-wgln24_icephys.nwb: 6 issues
+2026-12-13 03:49:47,493 [    INFO] [40/91] sub-H18-28-015/sub-H18-28-015_obj-sj5n50_icephys.nwb: 5 issues
+2026-12-13 03:49:47,811 [    INFO] [41/91] sub-H18-28-015/sub-H18-28-015_obj-3u86xs_icephys.nwb: 5 issues
+2026-12-13 03:49:49,860 [    INFO] [42/91] sub-H20-28-022/sub-H20-28-022_obj-hks4n9_icephys.nwb: 5 issues
+2026-12-13 03:49:54,172 [    INFO] [43/91] sub-H18-28-015/sub-H18-28-015_obj-1ojvqk8_icephys.nwb: 5 issues
+2026-12-13 03:49:56,495 [    INFO] [44/91] sub-H18-28-015/sub-H18-28-015_obj-wqd7m6_icephys.nwb: 5 issues
+2026-12-13 03:49:59,036 [    INFO] [45/91] sub-H19-28-025/sub-H19-28-025_obj-wkku4c_icephys.nwb: 5 issues
+2026-12-13 03:49:59,958 [    INFO] [46/91] sub-H19-28-025/sub-H19-28-025_obj-1r9l6s_icephys.nwb: 5 issues
+2026-12-13 03:50:00,272 [    INFO] [47/91] sub-H19-28-025/sub-H19-28-025_obj-489c6f_icephys.nwb: 5 issues
+2026-12-13 03:50:00,616 [    INFO] [48/91] sub-H19-28-019/sub-H19-28-019_icephys.nwb: 5 issues
+2026-12-13 03:50:05,304 [    INFO] [49/91] sub-H18-28-025/sub-H18-28-025_obj-jr1eyz_icephys.nwb: 5 issues
+2026-12-13 03:50:06,846 [    INFO] [50/91] sub-H18-28-026/sub-H18-28-026_icephys.nwb: 5 issues
+2026-12-13 03:50:07,885 [    INFO] [51/91] sub-H20-28-004/sub-H20-28-004_icephys.nwb: 5 issues
+2026-12-13 03:50:08,634 [    INFO] [52/91] sub-H18-28-025/sub-H18-28-025_obj-4ubkfz_icephys.nwb: 5 issues
+2026-12-13 03:50:11,305 [    INFO] [53/91] sub-H18-28-025/sub-H18-28-025_obj-ny4ziz_icephys.nwb: 5 issues
+2026-12-13 03:50:18,624 [    INFO] [54/91] sub-H18-28-013/sub-H18-28-013_obj-i2h56d_icephys.nwb: 5 issues
+2026-12-13 03:50:24,456 [    INFO] [55/91] sub-H18-28-013/sub-H18-28-013_obj-1piss2h_icephys.nwb: 5 issues
+2026-12-13 03:50:24,484 [    INFO] [56/91] sub-H18-28-016/sub-H18-28-016_obj-xswdmm_icephys.nwb: 5 issues
+2026-12-13 03:50:25,062 [    INFO] [57/91] sub-H18-28-013/sub-H18-28-013_obj-189zl3t_icephys.nwb: 5 issues
+2026-12-13 03:50:25,365 [    INFO] [58/91] sub-H18-28-016/sub-H18-28-016_obj-1l4l0lo_icephys.nwb: 5 issues
+2026-12-13 03:50:28,155 [    INFO] [59/91] sub-H19-28-001/sub-H19-28-001_icephys.nwb: 5 issues
+2026-12-13 03:50:32,857 [    INFO] [60/91] sub-H18-28-013/sub-H18-28-013_obj-ephl9m_icephys.nwb: 5 issues
+2026-12-13 03:50:43,359 [    INFO] [61/91] sub-H18-28-025/sub-H18-28-025_obj-r0wovk_icephys.nwb: 5 issues
+2026-12-13 03:50:50,582 [    INFO] [62/91] sub-H20-28-027/sub-H20-28-027_icephys.nwb: 5 issues
+2026-12-13 03:50:53,706 [    INFO] [63/91] sub-H19-28-015/sub-H19-28-015_obj-x3o60t_icephys.nwb: 5 issues
+2026-12-13 03:50:56,690 [    INFO] [64/91] sub-H19-28-007/sub-H19-28-007_obj-1g4rj5c_icephys.nwb: 5 issues
+2026-12-13 03:50:58,182 [    INFO] [65/91] sub-H19-28-007/sub-H19-28-007_obj-1jyzyo5_icephys.nwb: 5 issues
+2026-12-13 03:50:58,499 [    INFO] [66/91] sub-H19-28-007/sub-H19-28-007_obj-c8deye_icephys.nwb: 5 issues
+2026-12-13 03:51:00,151 [    INFO] [67/91] sub-H19-28-015/sub-H19-28-015_obj-1fmmdzl_icephys.nwb: 5 issues
+2026-12-13 03:51:02,575 [    INFO] [68/91] sub-H19-28-015/sub-H19-28-015_obj-19sczoc_icephys.nwb: 5 issues
+2026-12-13 03:51:04,169 [    INFO] [69/91] sub-H19-28-015/sub-H19-28-015_obj-1jk0ah4_icephys.nwb: 5 issues
+2026-12-13 03:51:04,761 [    INFO] [70/91] sub-H19-28-015/sub-H19-28-015_obj-vw9ofl_icephys.nwb: 5 issues
+2026-12-13 03:51:10,546 [    INFO] [71/91] sub-H19-28-015/sub-H19-28-015_obj-z2ba0c_icephys.nwb: 5 issues
+2026-12-13 03:51:10,813 [    INFO] [72/91] sub-H20-28-018/sub-H20-28-018_icephys.nwb: 5 issues
+2026-12-13 03:51:13,196 [    INFO] [73/91] sub-H19-28-015/sub-H19-28-015_obj-zxmk0p_icephys.nwb: 5 issues
+2026-12-13 03:51:13,698 [    INFO] [74/91] sub-H20-28-006/sub-H20-28-006_obj-mpb7lx_icephys.nwb: 6 issues
+2026-12-13 03:51:14,427 [    INFO] [75/91] sub-H19-28-005/sub-H19-28-005_obj-qtr6wy_icephys.nwb: 5 issues
+2026-12-13 03:51:15,101 [    INFO] [76/91] sub-H20-28-006/sub-H20-28-006_obj-1pljmik_icephys.nwb: 5 issues
+2026-12-13 03:51:16,627 [    INFO] [77/91] sub-H20-28-006/sub-H20-28-006_obj-phy1fd_icephys.nwb: 6 issues
+2026-12-13 03:51:19,816 [    INFO] [78/91] sub-H20-28-006/sub-H20-28-006_obj-1l25o4r_icephys.nwb: 5 issues
+2026-12-13 03:51:20,343 [    INFO] [79/91] sub-H19-28-005/sub-H19-28-005_obj-no5qay_icephys.nwb: 5 issues
+2026-12-13 03:51:22,991 [    INFO] [80/91] sub-H20-28-006/sub-H20-28-006_obj-f1jsq6_icephys.nwb: 5 issues
+2026-12-13 03:51:23,981 [    INFO] [81/91] sub-H20-28-006/sub-H20-28-006_obj-t8xnys_icephys.nwb: 5 issues
+2026-12-13 03:51:27,974 [    INFO] [82/91] sub-H20-28-008/sub-H20-28-008_obj-1umszxs_icephys.nwb: 5 issues
+2026-12-13 03:51:28,181 [    INFO] [83/91] sub-H20-28-006/sub-H20-28-006_obj-zecvo9_icephys.nwb: 6 issues
+2026-12-13 03:51:28,748 [    INFO] [84/91] sub-H20-28-008/sub-H20-28-008_obj-fio5y9_icephys.nwb: 5 issues
+2026-12-13 03:51:28,805 [    INFO] [85/91] sub-H20-28-008/sub-H20-28-008_obj-i3x4vp_icephys.nwb: 5 issues
+2026-12-13 03:51:31,522 [    INFO] [86/91] sub-H20-28-039/sub-H20-28-039_icephys.nwb: 5 issues
+2026-12-13 03:51:37,790 [    INFO] [87/91] sub-H20-28-009/sub-H20-28-009_obj-qy58hs_icephys.nwb: 5 issues
+2026-12-13 03:51:39,584 [    INFO] [88/91] sub-H20-28-009/sub-H20-28-009_obj-1htwdn3_icephys.nwb: 6 issues
+2026-12-13 03:51:41,607 [    INFO] [89/91] sub-H20-28-008/sub-H20-28-008_obj-te87he_icephys.nwb: 5 issues
+2026-12-13 03:51:43,550 [    INFO] [90/91] sub-H20-28-009/sub-H20-28-009_obj-1ge6w8q_icephys.nwb: 6 issues
+2026-12-13 03:51:44,001 [    INFO] [91/91] sub-H20-28-009/sub-H20-28-009_obj-1sz7ccv_icephys.nwb: 5 issues
+2026-12-13 03:51:45,336 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 560
+By severity:
+  ERROR: 364
+  WARNING: 105
+  INFO: 91
+By validator:
+  pynwb: 273
+  nwbinspector: 196
+  dandi: 91
+By standard:
+  NWB: 273
+  N/A: 196
+  DANDI-LAYOUT: 91
+2026-12-13 03:51:45,336 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.48.06Z-3854.log
+2026-12-13 03:51:45,994 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.51.45Z-25249.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
